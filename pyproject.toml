@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "django-sso-oauth"
-version = "1.0.2"
-description = "Django OAuth authentication middleware for admin interface"
+version = "2.0.0"
+description = "Django OAuth authentication middleware for the admin interface and the frontend"
 readme = "README.md"
 license = { file = "LICENSE" }
 authors = [
